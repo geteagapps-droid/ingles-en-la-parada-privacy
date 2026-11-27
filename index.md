@@ -15,7 +15,7 @@ Su progreso (frases dominadas, paradas aprobadas, racha, ajustes y si compró la
 La práctica de voz usa el permiso de micrófono, solo cuando usted toca "Hablar". El reconocimiento lo hace el servicio de reconocimiento de voz de su teléfono (Google). Según su teléfono, el audio puede procesarse en el dispositivo o enviarse a Google; esto se rige por la política de privacidad de Google. **La app no graba, no guarda y no envía su voz a nosotros.** Puede negar el permiso y seguir usando todo lo demás.
 
 **3. Compras**
-La versión completa (pago único) se procesa con **Google Play Billing**. Google maneja el pago; nosotros no recibimos ni vemos su tarjeta ni sus datos de pago. La app solo consulta a Google Play si usted tiene la compra para activar la versión completa.
+La versión completa (pago único de $25.99 USD) se procesa con **Google Play Billing**. Google maneja el pago; nosotros no recibimos ni vemos su tarjeta ni sus datos de pago. La app solo consulta a Google Play si usted tiene la compra para activar la versión completa.
 
 **4. Internet**
 Las frases, paradas y señales funcionan sin internet. La app usa internet solo para Google Play Billing y, si su teléfono lo necesita, para el reconocimiento de voz.
@@ -55,7 +55,7 @@ Your progress (mastered phrases, passed stops, streak, settings, and whether you
 Voice practice uses the microphone permission, only when you tap "Hablar" (Speak). Recognition is performed by your phone's speech-recognition service (Google). Depending on your phone, audio may be processed on-device or sent to Google, governed by Google's privacy policy. **The app does not record, store, or send your voice to us.** You may deny the permission and still use everything else.
 
 **3. Purchases**
-The full version (one-time payment) is processed by **Google Play Billing**. Google handles payment; we never receive or see your card or payment details. The app only asks Google Play whether you own the purchase in order to unlock the full version.
+The full version (one-time payment of $25.99 USD) is processed by **Google Play Billing**. Google handles payment; we never receive or see your card or payment details. The app only asks Google Play whether you own the purchase in order to unlock the full version.
 
 **4. Internet**
 Phrases, stops and signs work offline. The app uses the internet only for Google Play Billing and, if your phone requires it, for speech recognition.
